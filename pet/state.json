@@ -1,10 +1,10 @@
 {
-  "hunger": 25,
-  "fun": 0,
+  "hunger": 19.2,
+  "fun": 25,
   "energy": 0,
   "level": 3,
-  "care_count": 26,
-  "updated_at": "2026-12-17T01:16:38+00:00",
-  "decayed_at": "2026-12-17T01:16:38+00:00",
-  "applied_until": "2026-12-17T01:16:21+00:00"
+  "care_count": 27,
+  "updated_at": "2026-12-17T01:46:51+00:00",
+  "decayed_at": "2026-12-17T01:46:51+00:00",
+  "applied_until": "2026-12-17T01:46:32+00:00"
 }
